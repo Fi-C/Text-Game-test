@@ -1,0 +1,5 @@
+John|Cook|No|Pride||1|0|Hell
+Bob|The Builder|They bulid the blocks|Greed, Greed|Humility, Humility, Humility|2|3|Heaven
+God|Jesus|They are a God||Humility, Humility, Humility, Humility, Humility, Humility, Diligence|0|7|Heaven
+Fifunmi|Coker|Bad Boy|Gluttony, Gluttony||2|0|Hell
+Donkey|Kong|BANANAS|Pride, Greed, Lust, Envy, Gluttony, Wrath, Sloth|Humility, Charity, Chastity, Gratitude, Temperance, Patience, Diligence|7|7|Purgatory
